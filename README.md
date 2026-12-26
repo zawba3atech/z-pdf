@@ -38,4 +38,9 @@
 
 ملفاتك بتفضل على موبايلك بس، والتطبيق ما بيطلبش صلاحية للوصول ليها: إنت اللي بتختار الملف بنفسك.
 
+## المطور
+
+- قناة يوتيوب: [Ahmed Ragab](https://www.youtube.com/@Zawba3aTech)
+- التبرع: [PayPal](https://paypal.me/zawba3atech)
+
 </div>
