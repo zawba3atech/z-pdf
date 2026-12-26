@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="180" alt="Z PDF"></p>
+
 <div dir="rtl">
 
 # Z PDF
