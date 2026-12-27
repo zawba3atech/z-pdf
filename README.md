@@ -41,9 +41,9 @@
 <h2 align="center">المطور والتبرع</h2>
 
 <p align="center">
-<a href="https://www.youtube.com/@Zawba3aTech"><img src="youtube.svg" width="92" alt="قناة Ahmed Ragab على يوتيوب"></a>
+<a href="https://www.youtube.com/@Zawba3aTech"><img src="youtube.svg" width="64" alt="قناة Ahmed Ragab على يوتيوب"></a>
 &nbsp;&nbsp;
-<a href="https://paypal.me/zawba3atech"><img src="paypal.svg" width="92" alt="التبرع عن طريق PayPal"></a>
+<a href="https://paypal.me/zawba3atech"><img src="paypal.svg" width="64" alt="التبرع عن طريق PayPal"></a>
 </p>
 
 </div>
