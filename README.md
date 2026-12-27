@@ -38,9 +38,12 @@
 
 ملفاتك بتفضل على موبايلك بس، والتطبيق ما بيطلبش صلاحية للوصول ليها: إنت اللي بتختار الملف بنفسك.
 
-## المطور
+<h2 align="center">المطور والتبرع</h2>
 
-- قناة يوتيوب: [Ahmed Ragab](https://www.youtube.com/@Zawba3aTech)
-- التبرع: [PayPal](https://paypal.me/zawba3atech)
+<p align="center">
+<a href="https://www.youtube.com/@Zawba3aTech"><img src="youtube.svg" width="92" alt="قناة Ahmed Ragab على يوتيوب"></a>
+&nbsp;&nbsp;
+<a href="https://paypal.me/zawba3atech"><img src="paypal.svg" width="92" alt="التبرع عن طريق PayPal"></a>
+</p>
 
 </div>
